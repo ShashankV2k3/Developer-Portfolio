@@ -1,50 +1,63 @@
 # Shashank V — Developer Portfolio
 
-A responsive personal portfolio website built with **HTML, CSS and vanilla JavaScript**. The design uses a dark editorial layout, emerald accents, subtle motion and responsive navigation.
+A responsive personal portfolio website presenting my background, current technical skills, selected projects, and contact links.
 
-## Live preview
+🌐 **Live portfolio:** https://developer-portfolio-shashankv972-1666.vercel.app  
+💻 **GitHub:** https://github.com/ShashankV2k3  
+🔗 **LinkedIn:** https://www.linkedin.com/in/shashank-v2
 
-Enable GitHub Pages in the repository settings to publish the site from the `main` branch and the root folder.
+## Overview
+
+The site uses a dark editorial visual style, emerald accents, responsive layouts, and lightweight interactions. It is built with HTML, CSS, and vanilla JavaScript, with no build step or package installation required.
 
 ## Sections
 
-- Intro / hero
-- About
-- Skills and tools
-- Selected projects
-- Education and learning journey
+- Hero introduction and career focus
+- About and education
+- Technical skills and tools
+- Selected projects: FoodLoop and WildTrack AI
+- Learning journey
 - Contact and social links
 
 ## Tech stack
 
 - HTML5
-- CSS3 (custom properties, grid, flexbox, responsive media queries)
-- Vanilla JavaScript (mobile navigation, scroll reveal, dynamic year)
-- Google Fonts: Manrope and DM Mono
+- CSS3 — custom properties, Grid, Flexbox, and responsive media queries
+- Vanilla JavaScript — mobile navigation, scroll reveal, and dynamic year
+- Google Fonts — Manrope and DM Mono
 
 ## Run locally
 
-No build tools or package installation are required.
-
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/ShashankV2k3/Developer-Portfolio.git
+   cd Developer-Portfolio
    ```
+
 2. Open the folder in VS Code.
 3. Open `index.html` in a browser, or use the Live Server extension.
 
-## Personalise before sharing
+## Project structure
 
-- Confirm the contact email in `index.html`.
-- Replace the LinkedIn placeholder with your profile URL.
-- Add direct project repository links and screenshots as each project is ready.
-- Keep the project summaries aligned with the features actually implemented.
+```text
+Developer-Portfolio/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── README.md
+```
+
+## Deployment
+
+The portfolio is deployed on Vercel. The live site is available at the link above.
 
 ## Author
 
 **Shashank V**  
-GitHub: [@ShashankV2k3](https://github.com/ShashankV2k3)
+2025 Electronics and Communication Engineering graduate | Aspiring Full Stack Developer
 
 ---
-
 Built with curiosity and a focus on continuous learning.
