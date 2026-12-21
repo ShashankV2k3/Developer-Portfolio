@@ -41,3 +41,25 @@ if ("IntersectionObserver" in window) {
 } else {
   revealTargets.forEach((element) => element.classList.add("visible"));
 }
+
+// Reading progress and back-to-top affordance
+const progressBar = document.getElementById("reading-progress-bar");
+const backToTop = document.querySelector(".back-to-top");
+let scrollTicking = false;
+
+function updatePageProgress() {
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+  if (progressBar) progressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
+  if (backToTop) backToTop.classList.toggle("visible", window.scrollY > 500);
+  scrollTicking = false;
+}
+
+window.addEventListener("scroll", () => {
+  if (!scrollTicking) {
+    window.requestAnimationFrame(updatePageProgress);
+    scrollTicking = true;
+  }
+}, { passive: true });
+
+updatePageProgress();
