@@ -8,22 +8,28 @@ A responsive personal portfolio website presenting my background, current techni
 
 ## Overview
 
-The site uses a dark editorial visual style, emerald accents, responsive layouts, and lightweight interactions. It is built with HTML, CSS, and vanilla JavaScript, with no build step or package installation required.
+The site uses a dark editorial visual style, emerald accents, responsive layouts, accessible navigation, scroll progress, and lightweight interactions. It is built with HTML, CSS, and vanilla JavaScript, with no build step or package installation required.
 
-## Sections
+## Featured work
 
-- Hero introduction and career focus
-- About and education
-- Technical skills and tools
-- Selected projects: FoodLoop and WildTrack AI
-- Learning journey
-- Contact and social links
+### FoodLoop — Surplus Food Rescue Platform
+A Django website in development that aims to connect restaurants, bakeries and event organisers with nearby NGOs for surplus-food donation coordination and pickup tracking.
+
+### WildTrack AI — Wildlife Footprint Classification
+An educational computer-vision prototype using a TensorFlow / Keras CNN and Streamlit to classify uploaded wildlife footprint images. Predictions are estimates and require expert verification.
+
+[View WildTrack AI repository](https://github.com/ShashankV2k3/WildTrack-AI)
+
+### Rainfall Prediction — GreenAI
+A demonstration project with a Random Forest classifier and FastAPI interface for rainfall / no-rainfall classification. The current training workflow uses synthetic data, so it is not a validated weather forecast.
+
+[View Rainfall Prediction repository](https://github.com/ShashankV2k3/rainfall_prediction-GreenAI)
 
 ## Tech stack
 
 - HTML5
-- CSS3 — custom properties, Grid, Flexbox, and responsive media queries
-- Vanilla JavaScript — mobile navigation, scroll reveal, and dynamic year
+- CSS3 — custom properties, Grid, Flexbox, responsive media queries
+- Vanilla JavaScript — mobile navigation, scroll reveal, reading progress, dynamic year
 - Google Fonts — Manrope and DM Mono
 
 ## Run locally
