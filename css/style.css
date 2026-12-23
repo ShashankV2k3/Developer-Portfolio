@@ -39,3 +39,18 @@ html{scroll-padding-top:100px}
 .certificate-pdf-preview .certificate-view{opacity:1;transform:none}
 @media(max-width:950px){.certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.certificate-info p{min-height:90px}}
 @media(max-width:680px){.certificate-grid{grid-template-columns:1fr;gap:13px}.certificate-preview,.certificate-pdf-preview{height:205px}.certificate-info{padding:18px}.certificate-info p{min-height:0}.certificate-meta{font-size:7px}}
+
+/* Personal portrait hero */
+.profile-art{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:520px}
+.profile-frame{position:relative;width:min(390px,78vw);aspect-ratio:1/1.12;padding:12px;border:1px solid #a4f27865;border-radius:48% 48% 8px 8px;background:linear-gradient(145deg,#a4f27822,#7ce5d10b 55%,#10151d);box-shadow:0 30px 90px #0008,0 0 70px #a4f27812}
+.profile-photo{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;object-position:center 24%;border-radius:46% 46% 5px 5px;background:#aab0b8}
+.profile-orbit{position:absolute;inset:-18px;border:1px solid #7ce5d13d;border-radius:50% 50% 8px 8px;transform:rotate(7deg)}
+.profile-corner{position:absolute;z-index:2;width:42px;height:42px;border-color:var(--green);border-style:solid}
+.profile-corner-tl{top:0;left:0;border-width:2px 0 0 2px}
+.profile-corner-br{right:0;bottom:0;border-width:0 2px 2px 0}
+.profile-caption{display:flex;align-items:center;gap:10px;margin-top:24px;color:#dce7dd;font:10px var(--mono);letter-spacing:2px}
+.profile-caption>span:last-child{padding-left:10px;border-left:1px solid #46514b;color:var(--green);font-size:9px}
+.profile-art .chip-top{top:13%;right:-2%}.profile-art .chip-bottom{bottom:16%;left:-4%}
+.profile-art .art-index{bottom:4%;right:2%}
+@media(max-width:900px){.profile-art{min-height:420px;margin:20px 0 45px}.profile-frame{width:min(330px,72vw)}}
+@media(max-width:560px){.profile-art{min-height:390px}.profile-frame{width:min(285px,76vw)}.profile-art .chip-top{right:-1%;top:10%}.profile-art .chip-bottom{left:-1%;bottom:18%}.profile-caption{font-size:9px;letter-spacing:1px}}
